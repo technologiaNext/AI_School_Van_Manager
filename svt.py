@@ -37,15 +37,15 @@ div[data-baseweb="select"] {
 
 /* Student Card */
 .student-card {
-    padding: 12px;
+    padding: 10px;
     border-radius: 10px;
     border: 1px solid #444;
     background-color: #1e1e1e;
     color: #ffffff;
-    margin-bottom: 12px;
-    font-size: 14px;
-    line-height: 1.7;
-    min-height: 120px;
+    margin-bottom: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 110px;
 }
 
 /* Pickup Box */
@@ -59,9 +59,9 @@ div[data-baseweb="select"] {
     font-size: 14px;
 }
 
-/* Hardcoded Map Container */
+/* Map Container */
 .map-container {
-    margin-top: 15px;
+    margin-top: 12px;
     border-radius: 10px;
     overflow: hidden;
     border: 1px solid #444;
@@ -130,7 +130,7 @@ for van in vans:
     if option == selected_driver:
 
         # ==================================
-        # MAIN CONTENT
+        # MAIN LAYOUT
         # ==================================
 
         left_col, right_col = st.columns([1, 2])
@@ -165,39 +165,12 @@ for van in vans:
                 )
 
             # ----------------------------------
-            # BIJAPUR MAP
+            # STUDENTS BELOW PICKUP AREAS
             # ----------------------------------
-
-            st.markdown("### 🗺️ Bijapur Route Map")
-
-            st.markdown("""
-            <div class="map-container">
-
-            <iframe
-                src="https://www.google.com/maps?q=Bijapur,Karnataka&output=embed"
-                width="100%"
-                height="350"
-                style="border:0;"
-                allowfullscreen=""
-                loading="lazy">
-            </iframe>
-
-            </div>
-            """, unsafe_allow_html=True)
-
-        # ==================================
-        # RIGHT SIDE
-        # ==================================
-
-        with right_col:
 
             st.markdown("### 👨‍🎓 Students")
 
             students = van["students"]
-
-            # ----------------------------------
-            # DISPLAY 2 STUDENTS PER ROW
-            # ----------------------------------
 
             for i in range(0, len(students), 2):
 
@@ -217,9 +190,9 @@ for van in vans:
 
                         <b>{i+1}. {student['name']}</b><br>
 
-                        🎓 Standard: {student['standard']}<br>
-                        📞 Parent Contact: {student['parent_contact']}<br>
-                        📍 Pickup Point: {student['pickup_point']}
+                        🎓 {student['standard']}<br>
+                        📞 {student['parent_contact']}<br>
+                        📍 {student['pickup_point']}
 
                         </div>
                         """,
@@ -242,11 +215,38 @@ for van in vans:
 
                             <b>{i+2}. {student['name']}</b><br>
 
-                            🎓 Standard: {student['standard']}<br>
-                            📞 Parent Contact: {student['parent_contact']}<br>
-                            📍 Pickup Point: {student['pickup_point']}
+                            🎓 {student['standard']}<br>
+                            📞 {student['parent_contact']}<br>
+                            📍 {student['pickup_point']}
 
                             </div>
                             """,
                             unsafe_allow_html=True
                         )
+
+        # ==================================
+        # RIGHT SIDE
+        # ==================================
+
+        with right_col:
+
+            # ----------------------------------
+            # BIJAPUR MAP
+            # ----------------------------------
+
+            st.markdown("### 🗺️ Bijapur Streets Map")
+
+            st.markdown("""
+            <div class="map-container">
+
+            <iframe
+                src="https://www.google.com/maps?q=Bijapur,Karnataka&output=embed"
+                width="100%"
+                height="700"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy">
+            </iframe>
+
+            </div>
+            """, unsafe_allow_html=True)
