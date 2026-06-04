@@ -1,0 +1,60 @@
+{
+  "vans": [
+    {
+      "driver_name": "Bandenawaz",
+      "driver_phone": "8217587571",
+      "pickup_points": [
+          "Mangoli Base",
+         "Hudco",
+          "Darbar House",
+           "Bagayat Galli,Near DPM"
+        
+      ],
+
+      "students": [
+        {
+           "name": "Abdullah Nagarboudi",
+         "standard": "5th",
+          "parent_contact": "8970100123",
+          "pickup_point": "Bagayat Galli,Near DPM"
+        },
+        {
+          "name": "Sara Ali",
+          "standard": "3rd",
+          "parent_contact": "9000000002",
+          "pickup_point": "Darbar House"
+        },
+        {
+          "name": "Yusuf",
+          "standard": "7th",
+          "parent_contact": "9000000003",
+          "pickup_point": "Mangoli Base"
+        },
+        {
+          "name": "Ayesha",
+          "standard": "2nd",
+          "parent_contact": "9000000004",
+          "pickup_point": "Hudco"
+        }
+      ]
+    },
+    {
+      "driver_name": "Rehmatullailah",
+      "driver_phone": "8095067520",
+      "pickup_points": [
+        "Sakafroza",
+        "Main Busstand",
+        "Ataullah Chowk",
+        "Bagayat Galli,Near DPM"
+      ],
+      "students": [
+        {
+          "name": "Abdul Bari Nagarboudi",
+          "standard": "2nd",
+          "parent_contact": "8970100123",
+          "pickup_point": "Sakafroza"
+        }
+      ]
+    }
+  ]
+}
